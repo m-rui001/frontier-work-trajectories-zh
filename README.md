@@ -1,19 +1,21 @@
+---
+license: mit
+language:
+- zh
+pretty_name: Frontier Work Trajectories ZH
+tags:
+- agent-trajectories
+- chain-of-thought
+- chinese
+- tool-calling
+- trajectory-rewrite
+- benchmark
+---
+
 # Frontier Work Trajectories ZH
 
-将公开评测轨迹重写为中文第一人称工作轨迹的数据集。保留“消息 + 工具调用 + 工具结果”的 JSON 轨迹结构，主要改写其中的思考与工作叙述文字，覆盖 Claude、GPT、Gemini 系列共 14 个模型。
-
-**Hugging Face 数据集：** https://huggingface.co/datasets/m-rui001/frontier-work-trajectories-zh
-
-**许可证：** MIT
-
-## 当前统计
-
-- 记录数：617
-- 总字符数：2897917
-- 中文字符总数：1200038
-- 保留工具调用数：15182
-- 来源数：21
-- 覆盖模型：14 / 14
+将公开评测轨迹重写为中文第一人称工作轨迹的数据集。保留“消息 + 工具调用 + 工具结果”的 JSON 轨迹结构，主要改写其中的思考与工作叙述文字。
+覆盖 Claude、GPT、Gemini 系列共 14 个模型，来源随批次持续增加。
 
 ## 重要说明
 
@@ -21,7 +23,6 @@
 - 工具调用参数与结果按原始记录回填；超长结果会截断并标记 `result_truncated`。
 - 凭据样式字符串统一替换为 `[REDACTED_*]`，避免公开仓库触发密钥扫描。
 - 每条记录保留来源 URL、任务、模型与原始字符数，便于追溯。
-- 所有轨迹均来自公开可访问来源；未纳入禁止训练或无法验证来源的仓库。
 
 ## 重写标准
 
@@ -31,14 +32,9 @@
 4. 体现责任感、善意、共情与对他人处境的考虑，不美化伤害或欺骗。
 5. 去掉无意义重复、空洞套话与低质量内容。
 
-## 数据文件
+## 数据格式
 
-- `data/trajectories.jsonl.gz`：全量数据（gzip 压缩的 JSONL）。
-- `data/by_model/<model>.jsonl`：按模型分片的未压缩 JSONL。
-- `stats.json`：统计与模型/来源分布。
-- 按来源分片（`collab-.../by_source`）请见 Hugging Face 数据集仓库。
-
-### 核心字段
+`data/trajectories.jsonl` 为全量；`data/by_model/<model>.jsonl` 与 `data/by_source/<source>.jsonl` 为分片。每行一个 JSON 对象，核心字段：
 
 ```json
 {
@@ -63,61 +59,80 @@
 }
 ```
 
-## 模型分布
+## 当前统计
+
+- 记录数：906
+- 总字符数：4216139
+- 中文字符总数：1741688
+- 保留工具调用数：22785
 
 | 模型 | 记录数 |
 | --- | ---: |
-| Claude Fable 5.2 | 42 |
-| Claude Opus 5.5 | 65 |
-| GPT-6.3 Astra | 27 |
-| Gemini 4 Neon | 66 |
-| Claude Sonnet 5.5 | 37 |
-| Gemini 4 Carbon | 57 |
-| Claude Fable 5.1 | 41 |
-| GPT-6 Astra | 51 |
-| GPT-6.1 Terra | 27 |
-| GPT-6.2 Astra | 62 |
-| Gemini 4 Hydrogen | 31 |
-| GPT-6.1 Sol | 38 |
-| GPT-6.2 Sol | 34 |
-| Gemini 4 Argon | 39 |
-
-## 来源分布
+| Claude Fable 5.2 | 52 |
+| Claude Opus 5.5 | 91 |
+| GPT-6.3 Astra | 30 |
+| Gemini 4 Neon | 104 |
+| Claude Sonnet 5.5 | 63 |
+| Gemini 4 Carbon | 98 |
+| Claude Fable 5.1 | 46 |
+| GPT-6 Astra | 77 |
+| GPT-6.1 Terra | 47 |
+| GPT-6.2 Astra | 89 |
+| Gemini 4 Hydrogen | 50 |
+| GPT-6.1 Sol | 46 |
+| GPT-6.2 Sol | 48 |
+| Gemini 4 Argon | 65 |
 
 | 来源 | 记录数 |
 | --- | ---: |
-| MaxxBench Trajectories & Patches (Kaggle unlap/maxxbench-trajectories) | 158 |
-| OWE-Bench (Mercor) official trajectory | 126 |
-| FrontierML | 90 |
-| PreTrainBench/traces | 76 |
-| PostTrainBench-Trajectories (aisa-group/PostTrainBench-Trajectories) | 41 |
-| FrontierCS2/FrontierCS-2-runs | 31 |
-| FrontierSWE official traces | 21 |
-| One-Shot 3D Bench Traces (cfahlgren1/oneshot-3d-bench-traces) | 14 |
 | BespokeBench traces (embucket.com/bespokebench/traces) | 11 |
-| FrontierML (frontierml.org, Induction Labs) official trial trajectories | 10 |
-| WebArena-Pro/traces_gemini_cli_gemini-4-neon_high | 9 |
-| WebArena-Pro/traces_codex_gpt-6.2_sol_high | 7 |
-| WebArena-Pro/traces_codex_gpt-6.2_astra_high | 5 |
-| WebArena-Pro/traces_gemini_cli_gemini-4-carbon_high | 4 |
 | BinceQu/RoboHarness-assets (astra-v2-behavior) | 3 |
-| SeekBio/DogmaBench-Trajectories | 3 |
+| FrontierCS2/FrontierCS-2-runs | 53 |
+| FrontierML | 90 |
+| FrontierML (frontierml.org, Induction Labs) official trial trajectories | 10 |
+| FrontierSWE official traces | 21 |
+| MaxxBench Trajectories & Patches (Kaggle unlap/maxxbench-trajectories) | 286 |
 | OSWorld v2.1 / ALE v1.1 GPT-6.2 Sol trajectory showcase (newshawn/osworld-v21-showcase) | 2 |
+| OWE-Bench (Mercor) official trajectory | 211 |
+| One-Shot 3D Bench Traces (cfahlgren1/oneshot-3d-bench-traces) | 14 |
+| PostTrainBench-Trajectories (aisa-group/PostTrainBench-Trajectories) | 41 |
+| PreTrainBench/traces | 76 |
 | Search-SWE trajectories (ubowang/search-swe-gemini-4-argon) | 2 |
-| WebArena-Pro/neurips_2026_traces_coding_agents | 2 |
+| SeekBio/DogmaBench-Trajectories | 3 |
+| WebArena-Pro/neurips_2026_traces_coding_agents | 4 |
+| WebArena-Pro/traces_codex_gpt-6.2_astra_high | 19 |
+| WebArena-Pro/traces_codex_gpt-6.2_sol_high | 18 |
+| WebArena-Pro/traces_gemini_cli_gemini-4-carbon_high | 19 |
+| WebArena-Pro/traces_gemini_cli_gemini-4-neon_high | 21 |
 | techfren/pelican-astra-trace | 1 |
 | techfren/pelican-fable-trace | 1 |
 
-## 使用方式
+## 来源覆盖矩阵（目标库与新增公开来源）
 
-```bash
-# 查看全量数据（需先解压）
-gzip -dc data/trajectories.jsonl.gz | head -n 1 | jq .
+| 来源 | 已用记录 | 状态与说明 |
+| --- | ---: | --- |
+| PreTrainBench/traces | 76 | 已处理（HF parquet 抽样分段） |
+| aisa-group/PostTrainBench-Trajectories | 41 | 已处理（抽取各模型 Humaneval 运行片段） |
+| oneshot-3d-bench-traces（实际仓库 cfahlgren1/oneshot-3d-bench-traces） | 14 | 已处理（boeing / steam 任务） |
+| unlap/maxxbench-trajectories（Kaggle） | 286 | 已处理（通过 Kaggle 单文件接口按模型抽样，未下载 24.9 GB 整包） |
+| WebArena-Pro/neurips_2026_traces_coding_agents | 4 | 已处理（HTTP 分段 + 流式 zstd/tar 解压抽取任务轨迹，未下载整包） |
+| BinceQu/RoboHarness-assets | 3 | 已处理（astra-v2-behavior t00） |
+| FrontierSWE 官方 Traces | 21 | 已处理（多模型、多任务抽样：Astronomy、Cranelift、Flash FS、Qubit、FFmpeg 等） |
+| WebArena-Pro 各模型 traces | 77 | 已处理（Neon / Sol / Astra / Carbon 公开归档抽样） |
+| FrontierML（frontierml.ai） | 100 | 已处理（15 任务 × 6 目标模型全量） |
+| FrontierML（frontierml.org / Induction Labs） | 10 | 已处理（10 条公开 trial 轨迹） |
+| FrontierCS2/FrontierCS-2-runs | 53 | 已处理（多任务、多目标模型 PASS 轨迹） |
+| BespokeBench traces | 11 | 已处理（查询加速 episode） |
+| SeekBio/DogmaBench-Trajectories | 3 | 已处理（GPT-6.2 Sol 3 条通过质检） |
+| Search-SWE（HF ubowang/search-swe-gemini-4-argon） | 2 | 已处理（Gemini 4 Argon 2 条） |
+| OSWorld / ALE showcase | 2 | 已处理（GPT-6.2 Sol 2 条） |
+| MoreThought/GrandThought | 0 | 未找到：HF 404；其他 MoreThought 仓库为合成或风格迁移数据 |
+| Gridexis/Claude-5.5-sft-mixture | 0 | 暂未纳入：纯问答 SFT 混合，无逐条模型标签、无工具轨迹 |
+| Capable yet Parsimonious（arXiv:2609.26637） | 0 | 无公开轨迹语料；复现品为单轮 dummy tool，质量不足 |
+| OWE-Bench（Mercor） | 211 | 已处理（按目标模型从官方 traj 索引抽样） |
+| Mini-Frontier-Lab（站点+GitHub） | 0 | 仅公开榜单与参考解，未发现可下载的智能体原始轨迹 |
+| Gemini 4 Neon Safety Report（内部） | 0 | 内部 209 条 trajectory replay，无公开入口 |
 
-# 按模型查看
-head -n 1 data/by_model/gpt-6-2-sol.jsonl | jq .
-```
+## 状态
 
-## 许可与溯源
-
-本仓库代码与数据整理部分采用 MIT License。原始轨迹的版权与许可归属各自来源仓库/站点；每条记录保留 `source_url` 与来源名称。使用前请核对原始来源的使用条款。
+持续更新中。每个批次按来源逐个抓取、重写、质检后推送；暂缓来源可后续按模型/任务单独抽样。
