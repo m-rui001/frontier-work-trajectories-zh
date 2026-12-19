@@ -61,27 +61,27 @@ tags:
 
 ## 当前统计
 
-- 记录数：3678
-- 总字符数：17336281
-- 中文字符总数：8296358
-- 保留工具调用数：80482
+- 记录数：3786
+- 总字符数：17831983
+- 中文字符总数：8543489
+- 保留工具调用数：82131
 
 | 模型 | 记录数 |
 | --- | ---: |
-| Claude Fable 5.2 | 272 |
-| Claude Opus 5.5 | 642 |
-| GPT-6.3 Astra | 232 |
-| Gemini 4 Neon | 334 |
-| Claude Sonnet 5.5 | 295 |
-| Gemini 4 Carbon | 254 |
-| Claude Fable 5.1 | 155 |
-| GPT-6 Astra | 218 |
-| GPT-6.1 Terra | 173 |
-| GPT-6.2 Astra | 228 |
+| Claude Fable 5.2 | 276 |
+| Claude Opus 5.5 | 695 |
+| GPT-6.3 Astra | 234 |
+| Gemini 4 Neon | 344 |
+| Claude Sonnet 5.5 | 317 |
+| Gemini 4 Carbon | 256 |
+| Claude Fable 5.1 | 158 |
+| GPT-6 Astra | 220 |
+| GPT-6.1 Terra | 176 |
+| GPT-6.2 Astra | 230 |
 | Gemini 4 Hydrogen | 167 |
 | GPT-6.1 Sol | 170 |
-| GPT-6.2 Sol | 228 |
-| Gemini 4 Argon | 185 |
+| GPT-6.2 Sol | 231 |
+| Gemini 4 Argon | 187 |
 | Gemini 4 Helium | 20 |
 | MiniMax M4 | 105 |
 
@@ -118,7 +118,10 @@ tags:
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-08, real open-ended multi-agent society logs) | 4 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-09, real open-ended multi-agent society logs) | 5 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-10, real open-ended multi-agent society logs) | 10 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-11, real open-ended multi-agent society logs) | 8 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-14, real open-ended multi-agent society logs) | 8 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-15, real open-ended multi-agent society logs) | 23 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-16, real open-ended multi-agent society logs) | 9 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-17, real open-ended multi-agent society logs) | 12 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-09-22, real open-ended multi-agent society logs) | 1 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-10-15, real open-ended multi-agent society logs) | 2 |
@@ -163,6 +166,7 @@ tags:
 | DevMortimer/warden-omen-v2-trajectories (White Circle Halo multi-agent sessions) | 12 |
 | Director's Chair creative production desk real session (Fable 5.2 vs Gemini 4 Carbon vs GPT-6.2 Astra, Nov 2026) | 3 |
 | Docs-over-Priors Halo coding-agent session export (Kaggle emreocell/docs-over-priors-trajectories) | 32 |
+| Dream-Folding-Bench/casp17-agent-sessions (real CASP17 coding-agent protein structure prediction sessions, Gemini 4 Neon via Gemini CLI) | 8 |
 | Fable 5.2 vs Chess.com bot ladder real games (fable-chess, per-move reasoning + PGN, Nov 2026) | 3 |
 | FlaneAI/Claude-Code-Opus-5.5-Reasoning-summaries-Scientific-Research-Agents | 2 |
 | FrontierCS2/FrontierCS-2-runs | 107 |
@@ -194,6 +198,7 @@ tags:
 | GitHub hamzmu/astra-opus-libero-loho — GPT-6 Astra & Claude Opus 5.5 simulated Panda arm sessions | 4 |
 | GitHub morganlinton/vulcanbench-gemini4-neon-traces — Gemini 4 Neon Antigravity CLI session traces | 2 |
 | GitHub pndh/qualsbench-qualia-ablation — Gemini 4 Hydrogen Antigravity computational-research sessions | 2 |
+| GitHub/Zenodo: johnisking/token-cost-by-language — ai-coding-limit-line 真实编码评测日志 (DOI 10.5281/zenodo.23600477) | 7 |
 | GitHub: 7723qqq/minimax-m4-thinking-effort-bench (MiniMax-M4 三档思考强度设计题原始记录, 中文) | 1 |
 | GitHub: 7723qqq/minimax-m4-thinking-effort-bench (MiniMax-M4 硬题三档思考强度原始记录, 中文) | 5 |
 | GitHub: AgentBuff/agentbuff-model-eval (Gemini Helium xhigh 本地五维实测原始日志与 JSON 报告, 中文) | 1 |
@@ -205,8 +210,10 @@ tags:
 | GitHub: abuango/gemini-4-model-tests (real Antigravity CLI runs of Gemini 4 Hydrogen on coding/reasoning tasks) | 2 |
 | GitHub: binaryninja/bar-lineage (real multi-agent Claude Code / Codex / Antigravity session transcripts) | 23 |
 | GitHub: cc3wangdehai-hue/ple-baseline-trace-audit (ATIF trajectory, Claude Opus 5.5) | 5 |
+| GitHub: celador/weft (Weft Coordination Protocol multi-agent demo evidence, real Claude Code sessions) | 8 |
 | GitHub: changkun/goalless-agents (real Claude Code open-ended autonomous runs, Claude Fable 5.1) | 1 |
 | GitHub: cm-nakamura-shogo/blog-gemini-4-hydrogen (real Gemini 4 Hydrogen runs on Japanese coding/audit/puzzle/long-doc tasks) | 2 |
+| GitHub: csinva/weight-space-programming-autoresearch (Weight-Space Programming autoresearch Claude Code agent sessions) | 12 |
 | GitHub: entfane/armed_delivery_robot (LessWrong open-ended delivery-robot agent sessions) | 6 |
 | GitHub: erlezhu02/robotworld-results-public (Antigravity request skeleton, Gemini 4 Argon) | 3 |
 | GitHub: erlezhu02/robotworld-results-public (Claude Code robot-control stream, Claude Opus 5.5) | 3 |
@@ -720,13 +727,17 @@ tags:
 | HuggingFace: YashSax/imaginari-trajectories (Claude Code session for textcraft Halo entry) | 1 |
 | HuggingFace: haowjy/writing-assistant-halo-trajectories (agent sessions for the long-fiction co-writer Halo entry) | 15 |
 | HuggingFace: hfofsat/nanalogue-chat-genomics-traces (nanalogue-chat genomics agent sessions) | 6 |
+| HuggingFace: huixuhsu/SparkPilot-Nemotron-Trajectories (real Claude Code subagent sessions, Claude Opus 5.5) | 11 |
+| HuggingFace: huixuhsu/spark-failure-recovery-trajectories (real Claude Code subagent sessions, Claude Opus 5.5) | 13 |
 | HuggingFace: huynp2/run-doctor-trajectories (Run Doctor submission Claude Code / T3 Code real sessions) | 4 |
+| HuggingFace: kroonen-ai/kai-decider-trajectories (long Claude Code session behind four KAI Decider Halo Competition entries) | 2 |
 | HuggingFace: madpanch/reference-line-art-trajectories (Claude Code sessions for the continuous-line-art Halo entry) | 7 |
 | HuggingFace: madpanch/reference-line-art-trajectories (Codex CLI sessions for the continuous-line-art Halo entry) | 3 |
 | HuggingFace: medyas/halo-opt-gemma-agent-trajectories (Claude Code sessions for Halo opt-gemma submission) | 9 |
 | HuggingFace: owenqwenllmwine/claude-code-sonnet-games (real Claude Code sessions building original Three.js browser games, Claude Sonnet 5.5) | 10 |
 | HuggingFace: owenqwenllmwine/claude-code-sonnet-opus (real Claude Code sessions building full web products) | 4 |
 | HuggingFace: owenqwenllmwine/claude-code-sonnet-opus (real Claude Code sessions building web apps, finance/ops tools and websites, per-session model metadata) | 17 |
+| HuggingFace: peytonali/aac-expander-trajectories (Claude Code sessions behind an AAC abbreviation-expander Halo Competition entry, Claude Opus 5.5) | 10 |
 | HuggingFace: picuti-nckh/halo-design-remix-trajectories (Claude Code sessions for the design-remix Halo entry) | 2 |
 | HuggingFace: stacx-lab/kinex-handson-traces (Kinex HandsOn Transfer-16 robot trials, GPT-6.3 Astra xhigh) | 12 |
 | HuggingFriends/PixelWorld (Hugging Face) | 16 |
@@ -735,6 +746,7 @@ tags:
 | Investment-banking deck agent trajectories in LuLu1016/ib-deck-agent-eval (GitHub) | 10 |
 | JOHNISKING/claude-fable-5-2-real-bugs (GitHub run logs) | 8 |
 | Kaggle: johnisking/claude-fable-5-2-vs-opus-5-5-on-25-real-bugs（完整运行日志取自 johnisking/token-cost-by-language 仓库） | 24 |
+| Kaggle: johnisking/claude-haiku-vs-sonnet-vs-opus-on-25-real-bugs（完整运行日志取自 johnisking/token-cost-by-language 仓库） | 12 |
 | KarenSpinner/agent-off-ramp — real Claude Sonnet 5.5 agent sessions extracted from .eval archives | 4 |
 | KarenSpinner/agent-off-ramp — real Gemini 4 Argon agent sessions extracted from .eval archives | 9 |
 | KhalidAbdelaty/gemini-4-carbon-api — recorded Gemini 4 Carbon deployment-audit agent runs with tool calls/results | 6 |
