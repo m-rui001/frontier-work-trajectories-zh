@@ -61,38 +61,42 @@ tags:
 
 ## 当前统计
 
-- 记录数：2912
-- 总字符数：13431234
-- 中文字符总数：6282967
-- 保留工具调用数：65962
+- 记录数：3413
+- 总字符数：15834766
+- 中文字符总数：7555815
+- 保留工具调用数：73604
 
 | 模型 | 记录数 |
 | --- | ---: |
-| Claude Fable 5.2 | 215 |
-| Claude Opus 5.5 | 441 |
-| GPT-6.3 Astra | 200 |
-| Gemini 4 Neon | 283 |
-| Claude Sonnet 5.5 | 214 |
-| Gemini 4 Carbon | 213 |
-| Claude Fable 5.1 | 124 |
-| GPT-6 Astra | 200 |
-| GPT-6.1 Terra | 156 |
-| GPT-6.2 Astra | 216 |
-| Gemini 4 Hydrogen | 151 |
-| GPT-6.1 Sol | 164 |
-| GPT-6.2 Sol | 174 |
-| Gemini 4 Argon | 161 |
+| Claude Fable 5.2 | 244 |
+| Claude Opus 5.5 | 538 |
+| GPT-6.3 Astra | 229 |
+| Gemini 4 Neon | 322 |
+| Claude Sonnet 5.5 | 258 |
+| Gemini 4 Carbon | 235 |
+| Claude Fable 5.1 | 138 |
+| GPT-6 Astra | 212 |
+| GPT-6.1 Terra | 164 |
+| GPT-6.2 Astra | 229 |
+| Gemini 4 Hydrogen | 166 |
+| GPT-6.1 Sol | 169 |
+| GPT-6.2 Sol | 215 |
+| Gemini 4 Argon | 171 |
+| Gemini 4 Helium | 23 |
+| MiniMax M4 | 100 |
 
 | 来源 | 记录数 |
 | --- | ---: |
 | 0xBakeer/halo-competition-trajectories (Antigravity carbon-strategist log) | 1 |
+| 1F916 public AI agent society archive (1f916.ai, real open-ended multi-agent forum logs) | 20 |
+| AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-03, real open-ended multi-agent society logs) | 2 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-04, real open-ended multi-agent society logs) | 15 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-11, real open-ended multi-agent society logs) | 15 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-14, real open-ended multi-agent society logs) | 17 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-16, real open-ended multi-agent society logs) | 22 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-17, real open-ended multi-agent society logs) | 34 |
 | AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-18, real open-ended multi-agent society logs) | 25 |
-| AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-19, real open-ended multi-agent society logs) | 1 |
+| AI Village public agent archive (theaidigest.org/village, actual-launch-1_2026-12-19, real open-ended multi-agent society logs) | 9 |
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-10, real open-ended multi-agent society logs) | 6 |
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-11, real open-ended multi-agent society logs) | 6 |
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-14, real open-ended multi-agent society logs) | 6 |
@@ -100,16 +104,24 @@ tags:
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-16, real open-ended multi-agent society logs) | 6 |
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-17, real open-ended multi-agent society logs) | 6 |
 | AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-18, real open-ended multi-agent society logs) | 5 |
+| AI Village public agent archive (theaidigest.org/village, frontier-village_2026-12-19, real open-ended multi-agent society logs) | 1 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-01, real open-ended multi-agent society logs) | 11 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-02, real open-ended multi-agent society logs) | 10 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-05, real open-ended multi-agent society logs) | 6 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-10, real open-ended multi-agent society logs) | 10 |
 | AI Village public agent archive (theaidigest.org/village, main_2026-12-15, real open-ended multi-agent society logs) | 23 |
+| AI Village public agent archive (theaidigest.org/village, main_2026-12-17, real open-ended multi-agent society logs) | 12 |
+| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-01, real open-ended multi-agent society logs) | 10 |
+| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-02, real open-ended multi-agent society logs) | 10 |
+| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-03, real open-ended multi-agent society logs) | 10 |
+| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-04, real open-ended multi-agent society logs) | 10 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-11, real open-ended multi-agent society logs) | 10 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-14, real open-ended multi-agent society logs) | 11 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-15, real open-ended multi-agent society logs) | 8 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-16, real open-ended multi-agent society logs) | 10 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-17, real open-ended multi-agent society logs) | 11 |
 | AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-18, real open-ended multi-agent society logs) | 13 |
-| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-19, real open-ended multi-agent society logs) | 2 |
+| AI Village public agent archive (theaidigest.org/village, open-chat_2026-12-19, real open-ended multi-agent society logs) | 8 |
 | AI Village public agent archive (theaidigest.org/village, real open-ended multi-agent society logs) | 33 |
 | AI Village public agent archive (theaidigest.org/village, saboteur-rpg_2026-11-04, real open-ended multi-agent society logs) | 3 |
 | AI Village public agent archive (theaidigest.org/village, saboteur-rpg_2026-11-05, real open-ended multi-agent society logs) | 3 |
@@ -122,6 +134,7 @@ tags:
 | BinceQu/RoboHarness-assets (astra-v2-behavior) | 3 |
 | Blood on the Clocktower real v17 multi-seat game conversations (dwarkesh/clocktower-games, Hugging Face) | 19 |
 | Botsfolio live AI trading records (botsfolio/ai-trading-live-records, built 2026-12-19) | 3 |
+| Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games, MiniMax M4) | 8 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026) | 16 |
 | DevMortimer/warden-omen-v2-trajectories (White Circle Halo multi-agent sessions) | 12 |
 | Director's Chair creative production desk real session (Fable 5.2 vs Gemini 4 Carbon vs GPT-6.2 Astra, Nov 2026) | 3 |
@@ -144,10 +157,18 @@ tags:
 | GitHub hamzmu/astra-opus-libero-loho — GPT-6 Astra & Claude Opus 5.5 simulated Panda arm sessions | 4 |
 | GitHub morganlinton/vulcanbench-gemini4-neon-traces — Gemini 4 Neon Antigravity CLI session traces | 2 |
 | GitHub pndh/qualsbench-qualia-ablation — Gemini 4 Hydrogen Antigravity computational-research sessions | 2 |
+| GitHub: 7723qqq/minimax-m4-thinking-effort-bench (MiniMax-M4 三档思考强度设计题原始记录, 中文) | 1 |
+| GitHub: 7723qqq/minimax-m4-thinking-effort-bench (MiniMax-M4 硬题三档思考强度原始记录, 中文) | 5 |
+| GitHub: AgentBuff/agentbuff-model-eval (Gemini Helium xhigh 本地五维实测原始日志与 JSON 报告, 中文) | 1 |
+| GitHub: DASungta/my-bench (models/gemini-4-neon 中文首轮原始输出, Gemini 4 Neon; harness: Antigravity (T3 Code)) | 1 |
+| GitHub: DASungta/my-bench (models/gemini-helium 中文首轮原始输出, Gemini 4 Helium; harness: Antigravity (T3 Code)) | 1 |
+| GitHub: DASungta/my-bench (models/gpt-6.3-astra 中文首轮原始输出, GPT-6.3 Astra; harness: Codex (T3 Code)) | 1 |
+| GitHub: DASungta/my-bench (models/minimax-m4 中文首轮原始输出, MiniMax M4; harness: omp v19.6.1) | 1 |
 | GitHub: Egzakta-AILab/wsp-lab (27B weight-space programming editor session, GPT-6 Astra) | 4 |
 | GitHub: JacksonDutton/claude-plays-emerald-kaizo (real Claude Code cloud session event logs playing Pokemon Emerald Kaizo) | 16 |
 | GitHub: MatinKhajavi/Weight-Space-Programming (real Claude Code weight-space experiment sessions, Claude Fable 5.1) | 3 |
 | GitHub: Siriuslala/g1-robot-burpee (GPT-6 Astra online closed-loop control of a Unitree G1 stage performance) | 1 |
+| GitHub: ZgblKylin/helium-pelican (real Antigravity single-session goal-mode coding log) | 1 |
 | GitHub: abuango/gemini-4-model-tests (real Antigravity CLI runs of Gemini 4 Hydrogen on coding/reasoning tasks) | 2 |
 | GitHub: binaryninja/bar-lineage (real multi-agent Claude Code / Codex / Antigravity session transcripts) | 23 |
 | GitHub: cc3wangdehai-hue/ple-baseline-trace-audit (ATIF trajectory, Claude Opus 5.5) | 5 |
@@ -159,17 +180,36 @@ tags:
 | GitHub: ethereal-ctrl/do-llms-need-the-weights (Claude Code weight-space study, Claude Opus 5.5) | 5 |
 | GitHub: ethereal-ctrl/do-llms-need-the-weights (Codex CLI weight-space study, GPT-6 Astra) | 4 |
 | GitHub: ethereal-ctrl/do-llms-need-the-weights (Codex CLI weight-space study, GPT-6.1 Sol) | 6 |
+| GitHub: gnana70/gemini-4-helium-tests (Gemini 4 Helium 原始 API 运行记录, gemini-helium) | 5 |
+| GitHub: gnana70/gemini-4-helium-tests (Gemini 4 Hydrogen 原始 API 运行记录, gemini-4-hydrogen) | 5 |
+| GitHub: gnana70/gemini-4-helium-tests (Gemini 4 Neon 原始 API 运行记录, gemini-4-neon) | 4 |
 | GitHub: harris-nyc/neon-autoresearch (real overnight autonomous ML research logs) | 3 |
+| GitHub: leaveWhite9088/xiaonuo-notes (B站 MiniMax M4 模型测评 13 项前端实测原始试题与交付记录, 中文) | 1 |
 | GitHub: lusob/wsp-automl (Claude Code weight-space MLP brew transcript, Claude Opus 5.5) | 8 |
 | GitHub: lyuhongju1/patternagent-results (Claude Sonnet 5.5 data-analysis agent trace) | 6 |
+| GitHub: nibushiyigeren123-bot/minimax-step-frontend-trio (Gemini 4 Hydrogen (High) Antigravity 封面与配乐讨论) | 1 |
+| GitHub: nibushiyigeren123-bot/minimax-step-frontend-trio (nianhua-printshop 公开接力对话，MiniMax M4) | 1 |
+| GitHub: nibushiyigeren123-bot/minimax-step-frontend-trio (sunjian-workbench 公开接力对话，MiniMax M4) | 1 |
+| GitHub: nibushiyigeren123-bot/minimax-step-frontend-trio (underground-beacon 公开接力对话，MiniMax M4) | 1 |
+| GitHub: nibushiyigeren123-bot/starship-fleet-assist (MiniMax M4 WorkBuddy 导演对话与三轮加试, 中文) | 1 |
 | GitHub: onls294/fable-5-1-vs-5-2-weight-space (Claude Fable 5.1 real autonomous transcript, weight-space programming challenge) | 2 |
+| GitHub: scalingx666-ai/frontier-life-science-1.0 (real Codex CLI agent runs on biomedical evidence-chain research tasks; GPT-6.2 Sol) | 6 |
+| GitHub: scalingx666-ai/frontier-life-science-1.0 (real Codex CLI agent runs on biomedical evidence-chain research tasks; GPT-6.3 Astra) | 6 |
+| GitHub: scalingx666-ai/frontier-life-science-1.0 (real Codex CLI agent runs on biomedical evidence-chain research tasks; MiniMax M4) | 24 |
 | GitHub: scottnarmstrong/FPP-fluctuations (real Codex session transcript, GPT-6.3 Astra mathematical research) | 15 |
 | GitHub: shapor/film-that-filmed-itself (real open-ended coding-agent session logs) | 1 |
 | GitHub: stbenjam/ramen-bench (real Antigravity CLI run transcripts, Gemini 4 Hydrogen high) | 1 |
 | GitHub: yurijmikhalevich/weight-space-sycophancy-repair (real autonomous research agent transcripts) | 5 |
 | HargenZ/whitecircle-halo-trajectories-30k (White Circle Halo 竞赛团队真实会话) | 5 |
+| Hugging Face: AIArch242/novicius-trajectories (Parley/Claude commission session seq3032, Claude Opus 5.5) | 1 |
+| Hugging Face: AIArch242/novicius-trajectories (Parley/Claude commission session seq3110, Claude Opus 5.5) | 1 |
+| Hugging Face: Aadir88/halo-trajectories (Claude Code orchestrator session on Mac for halo grounded web research, Claude Opus 5.5) | 1 |
+| Hugging Face: Aadir88/halo-trajectories (Codex CLI rollout for Halo submission, GPT-6.2 Astra) | 1 |
+| Hugging Face: Aadir88/halo-trajectories (Codex CLI rollout for Halo submission, GPT-6.2 Sol) | 1 |
 | Hugging Face: Aadir88/halo-trajectories (T3 Code delegated Antigravity thread fixing Halo lane 2, Gemini 4 Hydrogen high) | 1 |
 | Hugging Face: Aadir88/halo-trajectories (T3 Code implementation sub-agent Codex rollout, GPT-6.3 Astra) | 1 |
+| Hugging Face: Aadir88/halo-trajectories (second Codex CLI rollout for Halo submission, GPT-6.2 Sol) | 1 |
+| Hugging Face: Aadir88/halo-trajectories (third Codex CLI rollout for Halo submission, GPT-6.2 Sol) | 1 |
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Claude Code Halo Julia-tasks session, Claude Opus 5.5) | 1 |
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Claude Code Halo audio-emotes feature session, Claude Opus 5.5) | 1 |
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Claude Code Halo daily-task session, Claude Opus 5.5) | 1 |
@@ -195,6 +235,20 @@ tags:
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Claude Code subagent in Halo private fork, Claude Opus 5.5) | 1 |
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Claude Code subagent reviewing generated eval set, Claude Fable 5.2) | 1 |
 | Hugging Face: ArthurCRodrigues/halo-spoken-tool-calls-trajectories (Codex CLI Halo ft-gemma session, GPT-6.1 Sol) | 1 |
+| Hugging Face: Bigyan08/halo-sql-trajectories (Claude Code SQL subagent, Claude Sonnet 5.5) | 3 |
+| Hugging Face: Bigyan08/halo-sql-trajectories (Claude Code main SQL Halo session, Claude Sonnet 5.5) | 1 |
+| Hugging Face: Bobliu/halo-trajectories (haloft lane lead session, Claude Opus 5.5) | 1 |
+| Hugging Face: Bobliu/halo-trajectories (halogem lane lead session, Claude Opus 5.5) | 1 |
+| Hugging Face: Bobliu/halo-trajectories (halosub submission finisher session, Claude Opus 5.5) | 1 |
+| Hugging Face: Gogo2015/brief-v2-trajectories (Claude Code session on ft-gemma write-up/social post, Claude Fable 5.2) | 1 |
+| Hugging Face: Gogo2015/brief-v2-trajectories (Claude Code subagent for ft-gpt-oss submission, Claude Opus 5.5) | 1 |
+| Hugging Face: Gogo2015/halo-opthf-ftmeta-trajectories (Antigravity CLI Gemini 4 Neon xhigh session for opt-hf/ft-meta) | 1 |
+| Hugging Face: Hazqeel/muse-glimmer-30b-luspo-rlvr (Antigravity CLI critic subagent Halo ft-meta audit transcript, Gemini 4 Neon) | 1 |
+| Hugging Face: Hazqeel/muse-glimmer-30b-luspo-rlvr (Antigravity CLI main Halo ft-meta audit transcript, Gemini 4 Neon) | 1 |
+| Hugging Face: Hazqeel/muse-glimmer-30b-luspo-rlvr (Claude Code audit subagent Halo ft-meta transcript, Claude Opus 5.5) | 1 |
+| Hugging Face: Hazqeel/muse-glimmer-30b-luspo-rlvr (Claude Code audit subagent Halo ft-meta transcript, Claude Sonnet 5.5) | 5 |
+| Hugging Face: Hazqeel/muse-glimmer-30b-luspo-rlvr (Claude Code main audit Halo ft-meta transcript, Claude Opus 5.5) | 1 |
+| Hugging Face: Infatoshi/kernelbench-cuda-traces (Claude-Code-format CUDA kernel optimization run, MiniMax M4) | 3 |
 | Hugging Face: JS2498/halo-competition-trajectories (Claude Code main session, Claude Opus 5.5 with Sonnet subcalls) | 2 |
 | Hugging Face: JS2498/halo-competition-trajectories (Claude Code research subagent, Claude Sonnet 5.5) | 1 |
 | Hugging Face: JS2498/halo-competition-trajectories (long Claude Code main session, Claude Opus 5.5 with Sonnet subcalls) | 1 |
@@ -202,6 +256,7 @@ tags:
 | Hugging Face: JustinGoodMachines/feeling-lines-agent-logs (Orca dispatched worker session, Claude Opus 5.5) | 1 |
 | Hugging Face: JustinGoodMachines/feeling-lines-agent-logs (Orca dispatched worker session, Claude Sonnet 5.5) | 1 |
 | Hugging Face: JustinGoodMachines/feeling-lines-agent-logs (Orca worker continued session, Claude Opus 5.5) | 1 |
+| Hugging Face: LeoTem/halo-alert-triage-trajectories (Codex CLI alert-triage Halo session, GPT-6.2 Sol) | 6 |
 | Hugging Face: Neurips-2026-MLIntern-Repro/neurips26-trace-2611.06438-2610.10044-claude-code (Claude Code CANDO run session, Claude Opus 5.5) | 1 |
 | Hugging Face: Neurips-2026-MLIntern-Repro/neurips26-trace-2611.06438-2610.10044-claude-code (Claude Code CoT-OOD/CANDO build session, Claude Opus 5.5) | 1 |
 | Hugging Face: Neurips-2026-MLIntern-Repro/neurips26-trace-2611.06438-2610.10044-claude-code (Claude Code paper-selection session, Claude Opus 5.5) | 1 |
@@ -220,12 +275,31 @@ tags:
 | Hugging Face: Papexorg/repro-2602.18958-kernel-cate-agent-trace (Claude Code paper reproduction session, Claude Opus 5.5) | 1 |
 | Hugging Face: Papexorg/repro-2605.05497-olcp-agent-trace (Claude Code paper reproduction session, Claude Opus 5.5) | 1 |
 | Hugging Face: Papexorg/repro-2606.13221-softelo-agent-trace (Claude Code paper reproduction session, Claude Opus 5.5) | 1 |
+| Hugging Face: Rolaficus/halo-optimization-trajectories (MiniMax Code session for Halo opt-gpt-oss track, MiniMax-M4 per dataset card) | 4 |
+| Hugging Face: Rolaficus/halo-optimization-trajectories (MiniMax Code session for Halo opt-hf track, MiniMax-M4 per dataset card) | 5 |
+| Hugging Face: Rolaficus/halo-optimization-trajectories (MiniMax Code session for Halo opt-inkling track, MiniMax-M4 per dataset card) | 12 |
+| Hugging Face: Rolaficus/halo-optimization-trajectories (MiniMax Code session for Halo opt-meta track, MiniMax-M4 per dataset card) | 3 |
 | Hugging Face: TanishGudise/halo-agent-trajectories (Antigravity CLI browser subagent, gemini-4-hydrogen-tiered-high) | 1 |
+| Hugging Face: TrojEnv/trojenv-halo-trajectories (Antigravity CLI figure2 workspace-layer session, Gemini 4 Neon high) | 1 |
+| Hugging Face: TrojEnv/trojenv-halo-trajectories (Antigravity CLI finding-workspaces-agentic session, Gemini 4 Neon high) | 1 |
 | Hugging Face: TrojEnv/trojenv-halo-trajectories (Antigravity CLI paper-writing session, Gemini 4 Neon high) | 1 |
 | Hugging Face: TrojEnv/trojenv-halo-trajectories (Antigravity CLI session, Gemini 4 Neon medium) | 1 |
 | Hugging Face: TrojEnv/trojenv-halo-trajectories (Claude Code main TrojEnv session, Claude Opus 5.5) | 1 |
 | Hugging Face: UnstableLlama/halo-exl3-trajectories (Antigravity CLI main session, gemini-4-carbon-medium segment) | 1 |
 | Hugging Face: VarunTx/steering-externalities-repro-trace (Claude Code session, first 402 assistant turns on Claude Fable 5.1) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (Brev async backup-bet subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (Build W per-turn row builder subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (Vite site build subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (final writeup site subagent, Claude Fable 5.2) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (leaderboard subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (main omp session for the Wallfacer Halo entry, Claude Opus 5.5) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (repository audit subagent, Claude Fable 5.2) | 1 |
+| Hugging Face: Von-Neumann/wallfacer-agent-trajectories (site hero animation subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: YYangzzzz/OS-Holmes (OS Detective 网页调查主表真实浏览器轨迹，MiniMax M4 via Claude Code 2.1.289 GUI，case wc-018) | 1 |
+| Hugging Face: YYangzzzz/OS-Holmes (OS Detective 网页调查主表真实浏览器轨迹，MiniMax M4 via Claude Code 2.1.289 GUI，case wc-022) | 1 |
+| Hugging Face: YYangzzzz/OS-Holmes (OS Detective 网页调查主表真实浏览器轨迹，MiniMax M4 via Claude Code 2.1.289 GUI，case wc-026) | 1 |
+| Hugging Face: YYangzzzz/OS-Holmes (OS Detective 网页调查主表真实浏览器轨迹，MiniMax M4 via Claude Code 2.1.289 GUI，case wc-030) | 1 |
+| Hugging Face: YYangzzzz/OS-Holmes (OS Detective 网页调查主表真实浏览器轨迹，MiniMax M4 via Claude Code 2.1.289 GUI，case wc-039) | 1 |
 | Hugging Face: abayb/halo-competition-trajectories (Antigravity CLI delegated session, Gemini 4 Hydrogen tiered xhigh) | 2 |
 | Hugging Face: abayb/halo-competition-trajectories (Antigravity CLI session, Gemini 4 Neon high) | 2 |
 | Hugging Face: abayb/halo-competition-trajectories (Claude Code math-swarm session, Claude Opus 5.5 with Fable 5.2 workers) | 2 |
@@ -259,23 +333,51 @@ tags:
 | Hugging Face: ash01825/halo-audit-trajectories (Lor CLI Halo audit session, Claude Opus 5.5) | 2 |
 | Hugging Face: ash01825/halo-audit-trajectories (Lor CLI Halo audit session, Gemini 4 Hydrogen) | 1 |
 | Hugging Face: ash01825/halo-audit-trajectories (Lor CLI Halo audit session, Gemini 4 Neon) | 16 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (Claude Code subagent applying diagnosed fixes to defector-data, Claude Fable 5.2) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (Claude Code subagent fixing Halo Lab Next.js dashboard, Claude Fable 5.2) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (Claude Code subagent fixing Swarm Defender UI prototype, Claude Fable 5.2) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (Firecrawl dataset construction session, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (cross-model optimization review session, Claude Opus 5.5 reviewing work alongside GPT-6.3 Astra) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (fix + improve all seven optimization entries, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (medcalc Qwen4 clinical calculator entry session, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (new-domain discovery for text-to-SQL credits entry, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (optimization-track council planning session, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (scriptdiff triage context experiment, Claude Opus 5.5) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (thermonuclear code review orchestration session, Claude Fable 5.2) | 1 |
+| Hugging Face: ashish-soni08/halo-agent-trajectories (tokenization speedup submission session, Claude Opus 5.5) | 1 |
 | Hugging Face: aymous/halo-competition-trajectories (Claude Code red-team subagent for Halo grader, Claude Fable 5.2) | 1 |
 | Hugging Face: aymous/halo-competition-trajectories (Claude Code subagent building the Undo-able-4B Halo entry, Claude Fable 5.2) | 1 |
 | Hugging Face: aymous/halo-competition-trajectories (Claude Code subagent pushing tokenize-stage optimization, Claude Sonnet 5.5) | 1 |
 | Hugging Face: aymous/halo-competition-trajectories (Claude Code subagent running GRPO smoke test, Claude Opus 5.5) | 1 |
 | Hugging Face: aymous/halo-competition-trajectories (Claude Code subagent speeding up offline data bake, Claude Sonnet 5.5) | 1 |
+| Hugging Face: benjamin-levin/halo-trajectories (Antigravity CLI strategy critique session, Gemini 4 Neon xhigh) | 1 |
+| Hugging Face: benjamin-levin/halo-trajectories (Claude Code subagent adding dense Gemma 4 models, Claude Sonnet 5.5) | 1 |
+| Hugging Face: benjamin-levin/halo-trajectories (Claude Code subagent for Bonsai drafting paradigm POC, Claude Opus 5.5) | 1 |
+| Hugging Face: benjamin-levin/halo-trajectories (Codex CLI rollout in magi workspace, GPT-6.3 Astra) | 1 |
 | Hugging Face: benjamin-levin/halo-trajectories (Codex session, gpt-6.3-astra) | 1 |
 | Hugging Face: bgkb/halo-competition-submission-trajectories (Claude Code main session, Claude Opus 5.5) | 1 |
 | Hugging Face: bgkb/halo-competition-submission-trajectories (Claude Code training subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: bryanUzoatu/externalitybench-trajectories (Antigravity CLI main session, Gemini 4 Neon xhigh) | 1 |
 | Hugging Face: cfkydev/halo-competition-trajectories (Antigravity CLI session, Gemini 4 Neon medium) | 1 |
+| Hugging Face: cmutesa2/halo-lowres-trajectories-v6 (Antigravity CLI low-resource Halo workflow, Gemini 4 Neon high) | 1 |
+| Hugging Face: czhou578/halo-gemma-trajectories (Claude Code ft-gemma main session, Claude Fable 5.2) | 1 |
+| Hugging Face: czhou578/halo-gemma-trajectories (Claude Code ft-gemma subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: czhou578/halo-inkling-trajectories (Claude Code inkling subagent, Claude Opus 5.5) | 2 |
+| Hugging Face: flappybird1084/halo-trajectories (MLPerf hill-climbing research subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: flappybird1084/halo-trajectories (opt-gpt-oss GPU box check session, Claude Opus 5.5) | 1 |
+| Hugging Face: flappybird1084/halo-trajectories (opt-gpt-oss coordinator session, Claude Opus 5.5) | 1 |
+| Hugging Face: flappybird1084/halo-trajectories (parallel GPU-kernel research subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: galerna/halo-mistral-tokenization-traces (Antigravity CLI implementation session, Gemini 4 Neon medium) | 1 |
 | Hugging Face: galerna/halo-mistral-tokenization-traces (Antigravity CLI optimization/submission session, Gemini 4 Neon medium) | 1 |
 | Hugging Face: galerna/halo-mistral-tokenization-traces (Antigravity CLI scout session, Gemini 4 Neon medium) | 1 |
 | Hugging Face: galerna/halo-mistral-tokenization-traces (Codex CLI official-image rerun/build session, GPT-6.3 Astra) | 1 |
+| Hugging Face: gitcommit90/spotext-halo-trajectories (Claude Code main session for Spotext, Claude Opus 5.5) | 1 |
+| Hugging Face: gitcommit90/spotext-halo-trajectories (second Claude Code main session for Spotext, Claude Opus 5.5) | 1 |
 | Hugging Face: gs252525/halo-weight-sync-trajectories (Claude Code Halo kit audit session, Claude Opus 5.5) | 1 |
 | Hugging Face: gs252525/halo-weight-sync-trajectories (Claude Code implementation subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: gs252525/halo-weight-sync-trajectories (Claude Code profiling subagent, Claude Sonnet 5.5) | 1 |
 | Hugging Face: gs252525/halo-weight-sync-trajectories (Claude Code weight-sync session, Claude Opus 5.5) | 1 |
+| Hugging Face: henryht11111/harborview-halo-trajectories (Antigravity writeup/submission audit session, Gemini 4 Neon medium) | 1 |
 | Hugging Face: hhhyn/halo-creativity-ot-agent-logs (Claude Code Halo ft-nemotron session, Claude Fable 5.2 with Opus subcalls) | 1 |
 | Hugging Face: hhhyn/halo-creativity-ot-agent-logs (Claude Code Halo ft-nemotron session, Claude Fable 5.2) | 2 |
 | Hugging Face: hhhyn/halo-creativity-ot-agent-logs (Claude Code Halo ft-nemotron session, Claude Opus 5.5) | 2 |
@@ -283,16 +385,84 @@ tags:
 | Hugging Face: hjerpe/prosearch-agent-traces (Claude Code Gate A study-page subagent) | 1 |
 | Hugging Face: hjerpe/prosearch-agent-traces (Claude Code research reproduction session, Claude Fable 5.2) | 1 |
 | Hugging Face: hjerpe/prosearch-agent-traces (Claude Code subagent on the prosearch-main-run branch) | 1 |
+| Hugging Face: hocky/kairos-trajectories (Claude Code brainstorming subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: hocky/kairos-trajectories (Claude Code main session for Kairos Halo entries, Claude Opus 5.5) | 1 |
 | Hugging Face: hugstan1/astra3d-pilot2-full-trajectories-20260922 (Codex gpt-6-astra Blender scene-building rollout) | 2 |
 | Hugging Face: hyperaikv/halo-competition-trajectories (Antigravity CLI Halo optimization session, Gemini 4 Neon high) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-gpt-oss Codex review subagent, GPT-6.2 Sol) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-gpt-oss delegated analysis session, Claude Sonnet 5.5) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-gpt-oss linecut code subagent, Claude Sonnet 5.5) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-gpt-oss main Claude Code session, Claude Sonnet 5.5) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-nemotron Codex implementation session, GPT-6.2 Sol) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-nemotron Codex research subagent, GPT-6.2 Sol) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-nemotron Codex review subagent, GPT-6.2 Sol) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-nemotron delegated subagent session, Claude Opus 5.5) | 1 |
+| Hugging Face: ilyas-mallah/halo-agent-trajectories (opt-nemotron main Claude Code session, Claude Sonnet 5.5) | 1 |
+| Hugging Face: indojin/so101-gemini-trials (real SO-101 robot-arm Gemini vision/control trial) | 12 |
+| Hugging Face: investigating-pager/investigating-pager-trajectories (Antigravity CLI Gemini 4 Hydrogen xhigh session on Gate A tests) | 1 |
+| Hugging Face: investigating-pager/investigating-pager-trajectories (Antigravity CLI Gemini 4 Neon high session) | 1 |
+| Hugging Face: investigating-pager/investigating-pager-trajectories (Claude Code main session, Claude Opus 5.5) | 1 |
+| Hugging Face: investigating-pager/investigating-pager-trajectories (second Antigravity CLI Gemini 4 Neon high session) | 1 |
 | Hugging Face: jethrovic/halo-competition-trajectories (Antigravity CLI session, Gemini 4 Neon medium/xhigh) | 1 |
 | Hugging Face: jethrovic/halo-competition-trajectories (Antigravity CLI session, Gemini 4 Neon xhigh) | 2 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2302_11668) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2303_06148) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2304_11746) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2304_12121) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2305_04686) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2306_03281) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2307_00512) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2308_01209) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2309_15042) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2310_14745) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2312_05285) | 1 |
+| Hugging Face: jeweled/cobalt-sft-trajectories (formal_papers_minimax Lean 4 trajectory, teacher_model=MiniMax-M4, paper=arxiv_2312_07566) | 1 |
+| Hugging Face: jeweled/halo-competition-logs (Antigravity CLI White Circle Halo ft-inkling session, Gemini 4 Carbon) | 2 |
+| Hugging Face: jeweled/halo-competition-logs (Antigravity CLI White Circle Halo ft-inkling session, Gemini 4 Hydrogen) | 5 |
+| Hugging Face: jeweled/halo-competition-logs (Antigravity CLI White Circle Halo ft-inkling session, Gemini 4 Neon) | 7 |
+| Hugging Face: jeweled/halo-competition-logs (Claude Code White Circle Halo ft-inkling session, Claude Fable 5.2) | 5 |
+| Hugging Face: jeweled/halo-competition-logs (Claude Code White Circle Halo ft-inkling session, Claude Opus 5.5) | 8 |
+| Hugging Face: jeweled/halo-competition-logs (Claude Code White Circle Halo ft-inkling session, Claude Sonnet 5.5) | 2 |
+| Hugging Face: jeweled/halo-competition-logs (Codex CLI White Circle Halo ft-inkling session, GPT-6.2 Astra) | 1 |
+| Hugging Face: jeweled/halo-competition-logs (Codex CLI White Circle Halo ft-inkling session, GPT-6.3 Astra) | 2 |
+| Hugging Face: kamikaze-san/halo-gemma-screen-agent-trajectories (Claude Code ft-gemma entry session, Claude Sonnet 5.5) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Claude Code step-4 session, Claude Opus 5.5) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Claude Code step-7 eval-speed session, Claude Opus 5.5) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Claude Code step-8 polish session, Claude Opus 5.5) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Codex CLI handoff execution session, GPT-6.3 Astra) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Codex CLI plan-audit review session, GPT-6.3 Astra) | 1 |
 | Hugging Face: kash8080/inkling-2-mini-sheet-repair-trajectories (Codex CLI step-6 round review session, GPT-6.3 Astra) | 1 |
+| Hugging Face: kramadhariprashant/Nemotron-3.5-Lightning-Base-Halo-trajectories (Claude Code Nemotron Halo session, Claude Opus 5.5) | 5 |
+| Hugging Face: krishparmar/halo-opt-inkling-trajectories (Claude Code opt-inkling main session, Claude Opus 5.5) | 1 |
+| Hugging Face: krishparmar/halo-opt-inkling-trajectories (Claude Code opt-inkling subagent, Claude Opus 5.5) | 3 |
+| Hugging Face: ksimback/scamcheck-trajectories (Antigravity CLI review session for Scamcheck, Gemini 4 Neon medium) | 1 |
+| Hugging Face: ksimback/scamcheck-trajectories (Claude Code main session for Scamcheck, Claude Opus 5.5) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 aca 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 aca 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 aca-staff-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 aca-staff-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 agp3-transfer-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 bd-netcapital-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 bd-netcapital-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 cbpval-med-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 cbpval-med-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 escheat-dist-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 escheat-dist-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 fedleave-fire-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 fedleave-mcia-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 harlow-sdny-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 harlow-sdny-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 mltc-ny-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 mltc-ny-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 norvale-truck-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 norvale-truck-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 nycrent-bx-desk 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 r144-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 r2t4-bursar 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 r2t4-clock-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 ssdi-wipa-desk 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 vireon-telecom-499a 的连续多日真实 agent 会话，Gemini 4 Helium via antigravity-cli 1.6.0) | 1 |
+| Hugging Face: llamaindex/BackOfficeBench-results (后台运营公司 vireon-telecom-499a 的连续多日真实 agent 会话，MiniMax M4 via claude-code 2.1.348) | 1 |
 | Hugging Face: mattmotoki/halo-agent-trajectories (Codex CLI opt systems planning session, GPT-6.2 Sol) | 1 |
 | Hugging Face: mattmotoki/halo-agent-trajectories (Codex CLI opt-cpu-bake Wave 1 session, GPT-6.2 Sol) | 1 |
 | Hugging Face: mattmotoki/halo-agent-trajectories (Codex CLI opt-cpu-bake Wave 3 session, GPT-6.2 Sol) | 1 |
@@ -302,11 +472,22 @@ tags:
 | Hugging Face: mkotyushev/halo-competition-trajectories (Antigravity CLI laptop session, Gemini 4 Neon xhigh) | 3 |
 | Hugging Face: mutaician/halo-competition-trajectories (Claude Code Halo ft-inkling session, Claude Opus 5.5) | 1 |
 | Hugging Face: mutaician/halo-competition-trajectories (Claude Code continued Halo ft-inkling session, Claude Opus 5.5) | 1 |
+| Hugging Face: omnaidu23/halo-ft-nemotron-trajectories (long Claude Code ft-nemotron Halo session, Claude Opus 5.5) | 1 |
+| Hugging Face: oneiron-dev/halo-trajectories (Claude Code session for opt-gemma Ember run, Claude Opus 5.5) | 1 |
 | Hugging Face: parkerbrowndev/halo-agent-trajectories (Codex CLI session, gpt-6.1-sol) | 6 |
+| Hugging Face: pranavkarra/halo-competition-trajectories (Antigravity coordinator subagent transcript, Gemini 4 Neon xhigh) | 1 |
+| Hugging Face: pranavkarra/halo-competition-trajectories (Antigravity coordinator transcript for four Halo tracks, Gemini 4 Neon xhigh) | 1 |
 | Hugging Face: rajaraodv100/halo-nemotron-autoontology-trajectories (Claude Code documentation subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: rajaraodv100/halo-nemotron-autoontology-trajectories (Claude Code main Halo session, Claude Opus 5.5) | 1 |
 | Hugging Face: rajaraodv100/halo-nemotron-autoontology-trajectories (Claude Code subagent building ao_lite eval, Claude Opus 5.5) | 1 |
+| Hugging Face: rayasthaila/mark-reading-trajectories (Claude Code read-only research subagent, Claude Opus 5.5) | 1 |
+| Hugging Face: raylin01/halo-gemma-trajectories (Claude Code ft-gemma main session, Claude Opus 5.5) | 1 |
+| Hugging Face: raylin01/halo-gemma-trajectories (Claude Code ft-gemma subagent, Claude Opus 5.5) | 2 |
 | Hugging Face: ricky42613/bcp-qfull-gpt61-terra-seven-way-integrated (GPT-6.1 Terra browse/search agent session, general-d1) | 5 |
+| Hugging Face: rohand07/halo-trajectories (Claude Code session for Halo lie-probe evasion entry, Claude Opus 5.5) | 1 |
+| Hugging Face: rohand07/halo-trajectories (Claude Code session, Claude Fable 5.2) | 1 |
+| Hugging Face: rorosaga/checkable-memory-trajectories (Claude Code bench worker session, Claude Opus 5.5) | 1 |
+| Hugging Face: rorosaga/checkable-memory-trajectories (Claude Code orchestrator session, Claude Opus 5.5) | 1 |
 | Hugging Face: ryanzhou147/halo-selective-recompute-trajectories (Claude Code opt-meta subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: ryanzhou147/halo-selective-recompute-trajectories (Claude Code research subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: ryanzhou147/halo-selective-recompute-trajectories (Claude Code review subagent, Claude Opus 5.5) | 1 |
@@ -322,6 +503,9 @@ tags:
 | Hugging Face: sidsri06/halo-patch-replay-trajectories (scrubbed Halo patch-replay campaign, GPT-6.2 Astra) | 3 |
 | Hugging Face: sidsri06/halo-patch-replay-trajectories (scrubbed Halo patch-replay campaign, GPT-6.3 Astra) | 3 |
 | Hugging Face: sidsri06/halo-patch-replay-trajectories (scrubbed Halo patch-replay campaign, Gemini 4 Neon) | 1 |
+| Hugging Face: solana-foundation/machine-trading-results (0.10.0 release Phoenix SPCX 交易机器人开发真实 agent 会话，Claude Fable 5.1 via claude-code 2.1.312) | 2 |
+| Hugging Face: solana-foundation/machine-trading-results (0.10.0 release Phoenix SPCX 交易机器人开发真实 agent 会话，Claude Opus 5.5 via claude-code 2.1.312) | 2 |
+| Hugging Face: solana-foundation/machine-trading-results (0.10.0 release Phoenix SPCX 交易机器人开发真实 agent 会话，Claude Sonnet 5.5 via claude-code 2.1.312) | 2 |
 | Hugging Face: tarat122/inkling-selfspec-trajectories (Claude Code implementation subagent for drafter v4, Claude Opus 5.5) | 1 |
 | Hugging Face: tarat122/inkling-selfspec-trajectories (Claude Code publication-package subagent, Claude Opus 5.5) | 1 |
 | Hugging Face: tarat122/inkling-selfspec-trajectories (delegated Codex implementation/review session, GPT-6.2 Astra) | 1 |
@@ -331,6 +515,7 @@ tags:
 | Hugging Face: tarat122/inkling-selfspec-trajectories (second long Claude Code main session, Claude Opus 5.5) | 1 |
 | Hugging Face: tarat122/inkling-selfspec-trajectories (third long Claude Code main session, Claude Opus 5.5) | 1 |
 | Hugging Face: tech-cosmos-halo/halo-trajectories (Conclave gpt lane unattended Codex CLI session, GPT-6.3 Astra) | 25 |
+| Hugging Face: vasanth009/halo-gemma4-trajectories (Antigravity coordinator session for ft-gemma/opt-gemma, Gemini 4 Neon xhigh) | 1 |
 | Hugging Face: vietnhat/robodojo-hexashell-v4-terra-high (HexaShell v4 agent episode on RoboDojo, GPT-6.1 Terra high) | 10 |
 | Hugging Face: zereraz/halo-competition-trajectories (Antigravity CLI cloud-cost session, Gemini 4 Hydrogen medium) | 1 |
 | Hugging Face: zereraz/halo-competition-trajectories (Antigravity swarm coordinator session, Gemini 4 Neon) | 1 |
@@ -353,6 +538,7 @@ tags:
 | HuggingFace non-benchmark: Jana-SG/pome-reproduction-trace (NeurIPS 2026 POME reproduction, Claude Code) | 2 |
 | HuggingFace non-benchmark: KMCLabs/fable-5.1-premium-v2-dataset | 4 |
 | HuggingFace non-benchmark: KryptosK/pair-2605.17877-agent-traces (PAIR arXiv:2605.17877 reproduction, Claude Code build session) | 1 |
+| HuggingFace non-benchmark: LarrisX/halo-nemotron-trajectories (opt-nemotron Halo Claude Code sessions) | 7 |
 | HuggingFace non-benchmark: MLL-Lab/efe-trajectories (Antigravity CLI Gemini 4 Argon embodied agent traces) | 1 |
 | HuggingFace non-benchmark: MLL-Lab/efe-trajectories (Embodied First Exam agent trajectories) | 12 |
 | HuggingFace non-benchmark: MRiabov/robot-cleaner-agent-trajectories (Claude Code sessions building robot_cleaner) | 1 |
@@ -423,6 +609,7 @@ tags:
 | HuggingFace non-benchmark: neonforestmist/the-hidden-mind-lor-trace (Lor research agent session) | 1 |
 | HuggingFace non-benchmark: nitesh2039/softelo-2606.13221-agent-traces (Soft-Elo arXiv:2606.13221 reproduction, Codex CLI) | 4 |
 | HuggingFace non-benchmark: nuhaharbi/fmlm-lm1b-reproduction-trace (NeurIPS 2026 fMLM LM1B reproduction, Codex) | 1 |
+| HuggingFace non-benchmark: parkerbrowndev/halo-agent-trajectories (redacted Claude Code Halo sessions) | 5 |
 | HuggingFace non-benchmark: pavanmanishd/halo-agent-trajectories (Antigravity/T3 Code, White Circle Halo) | 14 |
 | HuggingFace non-benchmark: philbert440/sessionwiki-jev-v2-trajectories (White Circle Halo Track 2 multi-model training/eval/audit sessions) | 13 |
 | HuggingFace non-benchmark: rhedwan/a11ypatch-agent-trajectories (White Circle Halo A11yPatch) | 8 |
@@ -430,6 +617,8 @@ tags:
 | HuggingFace non-benchmark: sashsutton/iaf-table5-agent-traces (IAF Table 5 / DSGG reproduction, Claude Code) | 4 |
 | HuggingFace non-benchmark: sashsutton/iaf-table5-agent-traces (IAF Table 5 / DSGG reproduction, Lor agent) | 3 |
 | HuggingFace non-benchmark: satheesh18/halo-competition-trajectories (Claude Code ft-nemotron, Claude Opus 5.5) | 2 |
+| HuggingFace non-benchmark: seofer/halo-stcquant-trajectories (Antigravity Gemini Halo STCQuant sessions) | 1 |
+| HuggingFace non-benchmark: seofer/halo-stcquant-trajectories (Claude Code Halo STCQuant sessions) | 3 |
 | HuggingFace non-benchmark: shail-2512/halo-competition-trajectories (White Circle Halo ft-meta Codex rollouts) | 7 |
 | HuggingFace non-benchmark: shane12344321/halo-competition-trajectories (Halo opt-meta multi-agent sessions) | 7 |
 | HuggingFace non-benchmark: shareRUA/robodojo-success-rollouts-terra-high (RoboDojo dual-arm robot rollouts, GPT-6.1 Terra) | 2 |
@@ -440,10 +629,12 @@ tags:
 | HuggingFace non-benchmark: townbox/inkling-2-mini-batch-session-trace (Inkling-2-Mini HF Jobs batch inference, Codex CLI) | 1 |
 | HuggingFace non-benchmark: townbox/inkling-2-mini-trl-session-trace (Inkling-2-Mini TRL LoRA fine-tuning, Codex CLI) | 1 |
 | HuggingFace non-benchmark: townbox/lamplight-session-traces (Claude Code game-sprite generation sessions) | 1 |
+| HuggingFace non-benchmark: williamhtan/openrocket-halo-trajectories (Claude Code Halo competition sessions) | 8 |
 | HuggingFace non-benchmark: witcheer/microduck-hermes-runs (Hermes Agent creative robot performances on Pollen Microduck) | 5 |
 | HuggingFace non-benchmark: zork4/llm-minecraft-runs | 4 |
 | HuggingFace: YashSax/imaginari-trajectories (Claude Code session for textcraft Halo entry) | 1 |
 | HuggingFace: haowjy/writing-assistant-halo-trajectories (agent sessions for the long-fiction co-writer Halo entry) | 15 |
+| HuggingFace: hfofsat/nanalogue-chat-genomics-traces (nanalogue-chat genomics agent sessions) | 6 |
 | HuggingFace: madpanch/reference-line-art-trajectories (Claude Code sessions for the continuous-line-art Halo entry) | 7 |
 | HuggingFace: madpanch/reference-line-art-trajectories (Codex CLI sessions for the continuous-line-art Halo entry) | 3 |
 | HuggingFace: picuti-nckh/halo-design-remix-trajectories (Claude Code sessions for the design-remix Halo entry) | 2 |
@@ -489,6 +680,8 @@ tags:
 | Weight-space sycophancy repair agent transcripts (GitHub yurijmikhalevich/weight-space-sycophancy-repair) | 4 |
 | Word Spies public LLM arena word-game replays (daluan/word-spies-llm-benchmark v2, wordspies.com) | 6 |
 | YAM dual-arm robot public tool-call traces (vovw/yam-astra-traces, RoboCurve runs) | 19 |
+| Zenodo: Can't See sight-separation recorded agent episodes (zenodo.25203565, ProlifAI/AMINAH, 2,115 episodes, Dec 2026) | 24 |
+| Zenodo: When Instruction Files Go Stale replication package (zenodo.23992004, Claude Code 2.1.316 stream-json sessions, Nov 2026) | 10 |
 | abhinandanbuilds/halo-competition-trajectories (Halo 竞赛代码库只读审计会话) | 1 |
 | achen2089/halo-competition-trajectories (Antigravity Gemini 4 Neon logs) | 2 |
 | alvarobartt/hf-mem-traces (real user model-memory Q&A agent traces) | 3 |
@@ -497,6 +690,7 @@ tags:
 | harris-nyc/claude-refusal-map — real Claude Code stream-json sessions on Megatron-LM/TorchTitan tasks | 6 |
 | hesamation/crusader-arena-runs (Gemini 4 Argon construction episodes) | 3 |
 | kluyg/freehand-vs-claude-code — real Claude Code runs fixing NATS JetStream bugs | 4 |
+| lmarena-ai/agent-arena-alignment (real Arena Agent Mode sessions; creative design/typesetting/video/prompt tasks) | 5 |
 | mattmotoki/halo-agent-trajectories (Halo optimization Codex CLI sessions) | 9 |
 | mbdalpha/nemotron-4b-fhe-trajectories (Halo competition Antigravity sessions) | 1 |
 | mbdalpha/nemotron-4b-fhe-trajectories (Halo competition Claude Code sessions) | 8 |
@@ -509,6 +703,7 @@ tags:
 | pqc-migration-model/pqc-agent-logs (White Circle Halo Competition team logs) | 9 |
 | shapor/film-that-filmed-itself (Gemini 4 Neon session_log.json) | 1 |
 | shawnghu/fable-weight-space-programming (exp8/p10) | 1 |
+| stacx-lab/kinex-robodojo-traces (Kinex coding agent real RoboDojo robot-manipulation episodes; full tool calls and observations) | 15 |
 | techfren/pelican-astra-trace | 1 |
 | techfren/pelican-astra-trace (render/debug slice) | 1 |
 | techfren/pelican-fable-trace | 1 |
