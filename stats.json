@@ -1,8 +1,8 @@
 {
   "records": 3786,
   "bad_lines": 0,
-  "total_chars": 17831983,
-  "total_chinese_chars": 8543489,
+  "total_chars": 17861003,
+  "total_chinese_chars": 8567264,
   "total_tool_calls": 82131,
   "models": {
     "Claude Fable 5.2": 276,
