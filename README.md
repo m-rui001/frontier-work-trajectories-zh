@@ -61,27 +61,27 @@ tags:
 
 ## 当前统计
 
-- 记录数：1721
-- 总字符数：7651461
-- 中文字符总数：3238127
-- 保留工具调用数：43360
+- 记录数：1838
+- 总字符数：8219766
+- 中文字符总数：3539179
+- 保留工具调用数：45712
 
 | 模型 | 记录数 |
 | --- | ---: |
 | Claude Fable 5.2 | 98 |
 | Claude Opus 5.5 | 228 |
-| GPT-6.3 Astra | 77 |
+| GPT-6.3 Astra | 103 |
 | Gemini 4 Neon | 178 |
 | Claude Sonnet 5.5 | 160 |
 | Gemini 4 Carbon | 148 |
-| Claude Fable 5.1 | 70 |
-| GPT-6 Astra | 137 |
-| GPT-6.1 Terra | 82 |
+| Claude Fable 5.1 | 81 |
+| GPT-6 Astra | 139 |
+| GPT-6.1 Terra | 103 |
 | GPT-6.2 Astra | 149 |
-| Gemini 4 Hydrogen | 84 |
-| GPT-6.1 Sol | 87 |
-| GPT-6.2 Sol | 117 |
-| Gemini 4 Argon | 106 |
+| Gemini 4 Hydrogen | 112 |
+| GPT-6.1 Sol | 112 |
+| GPT-6.2 Sol | 119 |
+| Gemini 4 Argon | 108 |
 
 | 来源 | 记录数 |
 | --- | ---: |
@@ -101,6 +101,7 @@ tags:
 | FrontierML | 90 |
 | FrontierML (frontierml.org, Induction Labs) official trial trajectories | 10 |
 | FrontierSWE official traces | 21 |
+| GPT-6.1 Sol real coding runs in omgisgithub/chinese-ai-cheaper (GitHub, OpenCode harness) | 2 |
 | GitHub: JacksonDutton/claude-plays-emerald-kaizo (real Claude Code cloud session event logs playing Pokemon Emerald Kaizo) | 16 |
 | GitHub: abuango/gemini-4-model-tests (real Antigravity CLI runs of Gemini 4 Hydrogen on coding/reasoning tasks) | 2 |
 | GitHub: binaryninja/bar-lineage (real multi-agent Claude Code / Codex / Antigravity session transcripts) | 23 |
@@ -128,9 +129,12 @@ tags:
 | HuggingFace non-benchmark: WhitehatD/cortex-trajectories | 8 |
 | HuggingFace non-benchmark: b09501048/dexverse-opus-5.5-runs (Claude Opus 5.5 policy-search runs on DexVerse) | 17 |
 | HuggingFace non-benchmark: binzhango/neurips-2026-*-trace | 10 |
+| HuggingFace non-benchmark: eldergenix/signoff-agent-trajectories (SignOff Halo Codex/Claude sessions) | 2 |
 | HuggingFace non-benchmark: ethduke/okc-gpu-kernel-sglang-agent-traces | 9 |
+| HuggingFace non-benchmark: gangadhar-payyavula/halo-competition-trajectories (White Circle Halo coding-agent sessions) | 36 |
 | HuggingFace non-benchmark: haowjy/halo-medical-agent-trajectories (biomedical lab analysis agent sessions) | 11 |
 | HuggingFace non-benchmark: jomasego/neurips-2026-exploring-starts-trace | 15 |
+| HuggingFace non-benchmark: korapando/halo-context-agent-sessions (White Circle Halo team agent sessions) | 2 |
 | HuggingFace non-benchmark: krush420/sovereign-code-audit-sft | 5 |
 | HuggingFace non-benchmark: lockoutgate/3model-mainnet-traces | 10 |
 | HuggingFace non-benchmark: micro1-inc/Dual-ArmSim | 2 |
@@ -139,8 +143,12 @@ tags:
 | HuggingFace non-benchmark: shail-2512/halo-competition-trajectories (White Circle Halo ft-meta Codex rollouts) | 7 |
 | HuggingFace non-benchmark: t14n/chess-autoresearch-30m3m | 21 |
 | HuggingFace non-benchmark: zork4/llm-minecraft-runs | 4 |
+| HuggingFriends/PixelWorld (Hugging Face) | 16 |
 | INONONO/fable-5.1-mario-trajectory | 1 |
+| Imeminereza/virtual-cell-reproduction-traces (Hugging Face) | 8 |
+| Investment-banking deck agent trajectories in LuLu1016/ib-deck-agent-eval (GitHub) | 10 |
 | JOHNISKING/claude-fable-5-2-real-bugs (GitHub run logs) | 8 |
+| LayerLens/agent-handoff-refund-test (Hugging Face) | 14 |
 | MCP task event streams & programmatic tool calling traces (olaservo/mcp-task-event-streams-traces) | 8 |
 | Math-To-Manim Fable 5.2 pipeline agent traces (HarleyCooper/math-to-manim-fable-traces) | 1 |
 | MaxxBench Trajectories & Patches (Kaggle unlap/maxxbench-trajectories) | 382 |
@@ -153,6 +161,7 @@ tags:
 | PreTrainBench/traces | 76 |
 | RAX robot session logs (robot-agent-exploration/robot-session-logs) | 7 |
 | RikiyaT/lm_understand-logs (Sparks of Weight-Space Programming, Codex CLI) | 10 |
+| RoboCasa365 robot-manipulation tool traces, GPT-6.3 Astra via Codex CLI (devpotatopotato/robocasa365-astra-sample) | 8 |
 | Search-SWE trajectories (ubowang/search-swe-gemini-4-argon) | 2 |
 | SeekBio/DogmaBench-Trajectories | 4 |
 | Sir-Olexander/lm_understand-logs-claude (Zenodo 10.5281/zenodo.24058885, Claude Code CLI) | 10 |
@@ -163,6 +172,7 @@ tags:
 | WebArena-Pro/traces_gemini_cli_gemini-4-carbon_high | 19 |
 | WebArena-Pro/traces_gemini_cli_gemini-4-neon_high | 21 |
 | Weight-space sycophancy repair agent transcripts (GitHub yurijmikhalevich/weight-space-sycophancy-repair) | 4 |
+| YAM dual-arm robot public tool-call traces (vovw/yam-astra-traces, RoboCurve runs) | 19 |
 | abhinandanbuilds/halo-competition-trajectories (Halo 竞赛代码库只读审计会话) | 1 |
 | achen2089/halo-competition-trajectories (Antigravity Gemini 4 Neon logs) | 2 |
 | alvarobartt/hf-mem-traces (real user model-memory Q&A agent traces) | 3 |
