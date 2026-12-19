@@ -418,7 +418,7 @@ tags:
 
 ## 相关语料
 
-- 总目录：[LLM Corpus Hub ZH](https://huggingface.co/datasets/m-rui001/llm-corpus-hub-zh)
+- 总目录：[LLM Corpus Hub](https://huggingface.co/datasets/m-rui001/zh-llm-corpus-hub)
 - Hugging Face 镜像：[frontier-agent-trajectories-zh](https://huggingface.co/datasets/m-rui001/frontier-agent-trajectories-zh)
 - GitHub 源仓库：[m-rui001/frontier-work-trajectories-zh](https://github.com/m-rui001/frontier-work-trajectories-zh)
 
