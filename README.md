@@ -26,11 +26,14 @@ tags:
 
 ## 重写标准
 
-1. 去除冗余，保持克制简洁。
-2. 保留并扩展思考、搜索、试错、验证过程，写成工作轨迹而非工作摘要。
-3. 去除 AI 腔、模板腔与免责声明腔，保留具体主体性。
-4. 体现责任感、善意、共情与对他人处境的考虑，不美化伤害或欺骗。
-5. 去掉无意义重复、空洞套话与低质量内容。
+1. 动态压缩比按任务内部节点难度决定：同一个任务里，根因定位、失败排除、实验设计、安全边界、架构取舍、关键参数/报错和验证证据等难点压缩更少（单回合 400—900 汉字，特别难可 1000+ 汉字并分多段）；列目录、重复轮询、批量同类命令、模板化状态汇报和原地打转等简单/低价值节点压到 1—3 句（约 40—120 汉字），必要时合并或跳过。
+2. 不按整条任务的难度统一总字数或统一每条长度；同一记录内逐回合思考长度应有明显起伏（难的地方长，简单的地方短），整体长度由素材中高价值难点的数量决定。
+3. 保留并扩展思考、搜索、试错、验证过程，写成工作轨迹而非工作摘要；复杂调试、审计与架构任务保留推理链、失败尝试和验证证据。
+4. 去除 AI 腔、模板腔与免责声明腔，保留具体主体性。
+5. 避免死板模板：不强行统一人称/时态/语气，按原文保留视角；不把探索压成“先…再…+下一步”的操作手册，保留决策分支、犹豫、推翻和未下结论；只把已验证内容写成确定事实，猜测和模糊地带直接说明状态；不强制段末下一步或固定 [final] 总结，允许以问题、假设、悬念、半句或空结尾收束。禁止高频边界声明句式（“不……也不……”“不把 X 当成/当作 Y”“如实说明/不猜/不凭空推测/不编造/不夸大/不假设/不下结论”“不是……而是……”“不是……，是……”），出现就逐句改成直接的事实或动作陈述。
+6. 体现责任感、善意、共情与对他人处境的考虑，不美化伤害或欺骗。
+7. 去掉无意义重复、空洞套话与低质量内容，不注水、不编造素材外事实。
+8. 新批次记录在 `meta.difficulty` 与 `meta.difficulty_reason` 中标注任务整体难度（仅作元数据，不决定统一字数），在 `meta.complexity` 中保留原始轨迹复杂度指标。
 
 ## 数据格式
 
@@ -61,16 +64,16 @@ tags:
 
 ## 当前统计
 
-- 记录数：3858
-- 总字符数：18195710
-- 中文字符总数：8755560
-- 保留工具调用数：84028
+- 记录数：3988
+- 总字符数：19122468
+- 中文字符总数：9134891
+- 保留工具调用数：87204
 
 | 模型 | 记录数 |
 | --- | ---: |
 | Claude Fable 5.2 | 276 |
 | Claude Opus 5.5 | 695 |
-| Claude Opus 5.6 | 36 |
+| Claude Opus 5.6 | 166 |
 | GPT-6.3 Astra | 270 |
 | Gemini 4 Neon | 344 |
 | Claude Sonnet 5.5 | 317 |
@@ -164,7 +167,7 @@ tags:
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games) | 22 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games, MiniMax M4) | 8 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026) | 16 |
-| CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions) | 72 |
+| CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions) | 202 |
 | DevMortimer/warden-omen-v2-trajectories (White Circle Halo multi-agent sessions) | 12 |
 | Director's Chair creative production desk real session (Fable 5.2 vs Gemini 4 Carbon vs GPT-6.2 Astra, Nov 2026) | 3 |
 | Docs-over-Priors Halo coding-agent session export (Kaggle emreocell/docs-over-priors-trajectories) | 32 |
@@ -835,7 +838,7 @@ tags:
 | Gridexis/Claude-5.5-sft-mixture | 0 | 暂未纳入：纯问答 SFT 混合，无逐条模型标签、无工具轨迹 |
 | Capable yet Parsimonious（arXiv:2609.26637） | 0 | 无公开轨迹语料；复现品为单轮 dummy tool，质量不足 |
 | OWE-Bench（Mercor） | 236 | 已处理（按目标模型从官方 traj 索引抽样） |
-| CommonTraces（commontraces.org，CC0 真实编码会话） | 72 | 已处理（优先 Claude Opus 5.6、GPT-6.3 Astra 真实工作轨迹） |
+| CommonTraces（commontraces.org，CC0 真实编码会话） | 202 | 已处理（优先 Claude Opus 5.6、GPT-6.3 Astra 真实工作轨迹） |
 | Mini-Frontier-Lab（站点+GitHub） | 0 | 仅公开榜单与参考解，未发现可下载的智能体原始轨迹 |
 | Gemini 4 Neon Safety Report（内部） | 0 | 内部 209 条 trajectory replay，无公开入口 |
 
