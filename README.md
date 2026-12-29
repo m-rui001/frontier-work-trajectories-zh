@@ -15,7 +15,7 @@ tags:
 # Frontier Work Trajectories ZH
 
 将公开评测轨迹重写为中文第一人称工作轨迹的数据集。保留“消息 + 工具调用 + 工具结果”的 JSON 轨迹结构，主要改写其中的思考与工作叙述文字。
-覆盖 Claude、GPT、Gemini 系列共 14 个模型，来源随批次持续增加。
+覆盖 Claude、GPT、Gemini、MiniMax 系列共 17 个模型，来源随批次持续增加。
 
 ## 重要说明
 
@@ -61,16 +61,17 @@ tags:
 
 ## 当前统计
 
-- 记录数：3786
-- 总字符数：17861003
-- 中文字符总数：8567264
-- 保留工具调用数：82131
+- 记录数：3858
+- 总字符数：18195710
+- 中文字符总数：8755560
+- 保留工具调用数：84028
 
 | 模型 | 记录数 |
 | --- | ---: |
 | Claude Fable 5.2 | 276 |
 | Claude Opus 5.5 | 695 |
-| GPT-6.3 Astra | 234 |
+| Claude Opus 5.6 | 36 |
+| GPT-6.3 Astra | 270 |
 | Gemini 4 Neon | 344 |
 | Claude Sonnet 5.5 | 317 |
 | Gemini 4 Carbon | 256 |
@@ -163,6 +164,7 @@ tags:
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games) | 22 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games, MiniMax M4) | 8 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026) | 16 |
+| CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions) | 72 |
 | DevMortimer/warden-omen-v2-trajectories (White Circle Halo multi-agent sessions) | 12 |
 | Director's Chair creative production desk real session (Fable 5.2 vs Gemini 4 Carbon vs GPT-6.2 Astra, Nov 2026) | 3 |
 | Docs-over-Priors Halo coding-agent session export (Kaggle emreocell/docs-over-priors-trajectories) | 32 |
@@ -833,6 +835,7 @@ tags:
 | Gridexis/Claude-5.5-sft-mixture | 0 | 暂未纳入：纯问答 SFT 混合，无逐条模型标签、无工具轨迹 |
 | Capable yet Parsimonious（arXiv:2609.26637） | 0 | 无公开轨迹语料；复现品为单轮 dummy tool，质量不足 |
 | OWE-Bench（Mercor） | 236 | 已处理（按目标模型从官方 traj 索引抽样） |
+| CommonTraces（commontraces.org，CC0 真实编码会话） | 72 | 已处理（优先 Claude Opus 5.6、GPT-6.3 Astra 真实工作轨迹） |
 | Mini-Frontier-Lab（站点+GitHub） | 0 | 仅公开榜单与参考解，未发现可下载的智能体原始轨迹 |
 | Gemini 4 Neon Safety Report（内部） | 0 | 内部 209 条 trajectory replay，无公开入口 |
 
