@@ -33,11 +33,11 @@ tags:
 5. 避免死板模板：不强行统一人称/时态/语气，按原文保留视角；不把探索压成“先…再…+下一步”的操作手册，保留决策分支、犹豫、推翻和未下结论；只把已验证内容写成确定事实，猜测和模糊地带直接说明状态；不强制段末下一步或固定 [final] 总结，允许以问题、假设、悬念、半句或空结尾收束。禁止高频边界声明句式（“不……也不……”“不把 X 当成/当作 Y”“如实说明/不猜/不凭空推测/不编造/不夸大/不假设/不下结论”“不是……而是……”“不是……，是……”），出现就逐句改成直接的事实或动作陈述。
 6. 体现责任感、善意、共情与对他人处境的考虑，不美化伤害或欺骗。
 7. 去掉无意义重复、空洞套话与低质量内容，不注水、不编造素材外事实。
-8. 新批次记录在 `meta.difficulty` 与 `meta.difficulty_reason` 中标注任务整体难度（仅作元数据，不决定统一字数），在 `meta.complexity` 中保留原始轨迹复杂度指标。
+8. 新批次记录在 `meta.required_reasoning_effort`（`low` / `medium` / `high` / `xhigh` / `max`）与 `meta.reasoning_effort_reason` 中标注完成该任务所需的最低有效推理强度，对应市面模型推理强度档位：三档模型为 low/medium/high，五档模型在其上增加 xhigh/max；该字段仅作任务级元数据，不决定统一字数。原始运行配置中的 `meta.reasoning_effort` 保持原样，在 `meta.complexity` 中保留原始轨迹复杂度指标。
 
 ## 数据格式
 
-`data/trajectories.jsonl` 为全量；`data/by_model/<model>.jsonl` 与 `data/by_source/<source>.jsonl` 为分片。每行一个 JSON 对象，核心字段：
+`data/trajectories_part_01.jsonl` … `data/trajectories_part_08.jsonl` 为全量按 GitHub 单文件大小限制切分的 8 卷 JSONL（按文件名顺序拼接即完整 `trajectories.jsonl`）；`data/by_model/<model>.jsonl` 为按模型分片；Hugging Face 版本提供未切分的 `data/trajectories.jsonl` 与 `data/by_source/<source>.jsonl`。每行一个 JSON 对象，核心字段：
 
 ```json
 {
@@ -65,9 +65,9 @@ tags:
 ## 当前统计
 
 - 记录数：3988
-- 总字符数：19122468
-- 中文字符总数：9134891
-- 保留工具调用数：87204
+- 总字符数：19202927
+- 中文字符总数：9101706
+- 保留工具调用数：86907
 
 | 模型 | 记录数 |
 | --- | ---: |
