@@ -37,7 +37,7 @@ tags:
 
 ## 数据格式
 
-`data/trajectories_part_01.jsonl` … `data/trajectories_part_08.jsonl` 为全量按 GitHub 单文件大小限制切分的 8 卷 JSONL（按文件名顺序拼接即完整 `trajectories.jsonl`）；`data/by_model/<model>.jsonl` 为按模型分片；Hugging Face 版本提供未切分的 `data/trajectories.jsonl` 与 `data/by_source/<source>.jsonl`。每行一个 JSON 对象，核心字段：
+`data/trajectories.jsonl` 为全量；`data/by_model/<model>.jsonl` 与 `data/by_source/<source>.jsonl` 为分片。每行一个 JSON 对象，核心字段：
 
 ```json
 {
@@ -65,9 +65,9 @@ tags:
 ## 当前统计
 
 - 记录数：3988
-- 总字符数：19249344
-- 中文字符总数：9011209
-- 保留工具调用数：86791
+- 总字符数：19250932
+- 中文字符总数：8974481
+- 保留工具调用数：86754
 
 | 模型 | 记录数 |
 | --- | ---: |
