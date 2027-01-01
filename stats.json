@@ -1,16 +1,16 @@
 {
-  "records": 3988,
+  "records": 4020,
   "bad_lines": 0,
-  "total_chars": 19250932,
-  "total_chinese_chars": 8974481,
-  "total_tool_calls": 86754,
+  "total_chars": 19424341,
+  "total_chinese_chars": 9051191,
+  "total_tool_calls": 87618,
   "models": {
-    "Claude Fable 5.2": 276,
+    "Claude Fable 5.2": 284,
     "Claude Opus 5.5": 695,
     "GPT-6.2 Astra": 230,
     "GPT-6.2 Sol": 231,
-    "GPT-6.3 Astra": 270,
-    "Gemini 4 Neon": 344,
+    "GPT-6.3 Astra": 278,
+    "Gemini 4 Neon": 352,
     "GPT-6 Astra": 220,
     "Gemini 4 Carbon": 256,
     "Claude Fable 5.1": 158,
@@ -21,7 +21,7 @@
     "GPT-6.1 Terra": 176,
     "MiniMax M4": 105,
     "Gemini 4 Helium": 20,
-    "Claude Opus 5.6": 166
+    "Claude Opus 5.6": 174
   },
   "sources": {
     "PreTrainBench/traces": 75,
@@ -746,14 +746,14 @@
     "GitHub: celador/weft (Weft Coordination Protocol multi-agent demo evidence, real Claude Code sessions)": 8,
     "GitHub: csinva/weight-space-programming-autoresearch (Weight-Space Programming autoresearch Claude Code agent sessions)": 12,
     "Dream-Folding-Bench/casp17-agent-sessions (real CASP17 coding-agent protein structure prediction sessions, Gemini 4 Neon via Gemini CLI)": 8,
-    "CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions)": 202
+    "CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions)": 234
   },
   "by_model": {
-    "Claude Fable 5.2": 276,
+    "Claude Fable 5.2": 284,
     "Claude Opus 5.5": 695,
-    "Claude Opus 5.6": 166,
-    "GPT-6.3 Astra": 270,
-    "Gemini 4 Neon": 344,
+    "Claude Opus 5.6": 174,
+    "GPT-6.3 Astra": 278,
+    "Gemini 4 Neon": 352,
     "Claude Sonnet 5.5": 317,
     "Gemini 4 Carbon": 256,
     "Claude Fable 5.1": 158,
