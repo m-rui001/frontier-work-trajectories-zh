@@ -64,17 +64,17 @@ tags:
 
 ## 当前统计
 
-- 记录数：4054
-- 总字符数：19544921
-- 中文字符总数：9167117
-- 保留工具调用数：88411
+- 记录数：4070
+- 总字符数：19603738
+- 中文字符总数：9202527
+- 保留工具调用数：88742
 
 | 模型 | 记录数 |
 | --- | ---: |
 | Claude Fable 5.2 | 284 |
 | Claude Mythos 5.2 | 2 |
 | Claude Opus 5.5 | 695 |
-| Claude Opus 5.6 | 206 |
+| Claude Opus 5.6 | 222 |
 | GPT-6.3 Astra | 278 |
 | Gemini 4 Neon | 352 |
 | Claude Sonnet 5.5 | 317 |
@@ -168,7 +168,7 @@ tags:
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games) | 22 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026 fresh games, MiniMax M4) | 8 |
 | Buyout Game real multi-agent bargaining/transfer game transcripts (lechmazur/buyout_game, December 2026) | 16 |
-| CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions) | 268 |
+| CommonTraces public agent logs (commontraces.org, CC0 real-world coding sessions) | 284 |
 | DevMortimer/warden-omen-v2-trajectories (White Circle Halo multi-agent sessions) | 12 |
 | Director's Chair creative production desk real session (Fable 5.2 vs Gemini 4 Carbon vs GPT-6.2 Astra, Nov 2026) | 3 |
 | Docs-over-Priors Halo coding-agent session export (Kaggle emreocell/docs-over-priors-trajectories) | 32 |
@@ -839,7 +839,7 @@ tags:
 | Gridexis/Claude-5.5-sft-mixture | 0 | 暂未纳入：纯问答 SFT 混合，无逐条模型标签、无工具轨迹 |
 | Capable yet Parsimonious（arXiv:2609.26637） | 0 | 无公开轨迹语料；复现品为单轮 dummy tool，质量不足 |
 | OWE-Bench（Mercor） | 236 | 已处理（按目标模型从官方 traj 索引抽样） |
-| CommonTraces（commontraces.org，CC0 真实编码会话） | 268 | 已处理（优先 Claude Opus 5.6、GPT-6.3 Astra 真实工作轨迹） |
+| CommonTraces（commontraces.org，CC0 真实编码会话） | 284 | 已处理（优先 Claude Opus 5.6、GPT-6.3 Astra 真实工作轨迹） |
 | Mini-Frontier-Lab（站点+GitHub） | 0 | 仅公开榜单与参考解，未发现可下载的智能体原始轨迹 |
 | Gemini 4 Neon Safety Report（内部） | 0 | 内部 209 条 trajectory replay，无公开入口 |
 
